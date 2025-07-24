@@ -60,11 +60,7 @@ public class PatientController {
 	    List<MedicalRecordResponseDto> history = patientService.getMedicalHistoryByPatientId(patientId);
 	    return ResponseEntity.ok(history);
 	}
-	@GetMapping("/by-username/{username}")
-	public ResponseEntity<ResponseStructure<Patient>> getPatientByUsername(@PathVariable String username) {
-	    return patientService.getPatientByUsername(username);
-	}
-
+	
 
 
 }

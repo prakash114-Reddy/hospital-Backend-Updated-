@@ -87,7 +87,9 @@ public class SecurityConfig {
                                 "/api/contact/**",
                                 "/api/payment/**", // If payment callback is unauthenticated
                                 "/api/medicines/**", // If medicine list is public
-                                "/api/otp/**" // ✨ Keep OTP endpoints permitAll
+                                "/api/otp/**",
+                                "/api/superadmin/**"// ✨ Keep OTP endpoints permitAll
+                             
                         ).permitAll()
                         // ✅ REMOVED "/api/users/**" from permitAll().
                         // Now, /api/users endpoints will require authentication.
