@@ -9,6 +9,8 @@ public class BillDto {
     private Double totalAmount;
     private LocalDate billingDate;
     private Long appointmentId;
+    private String paymentStatus;
+
 
     // Getters and Setters
     public Long getBillId() {
@@ -58,4 +60,12 @@ public class BillDto {
     public void setAppointmentId(Long appointmentId) {
         this.appointmentId = appointmentId;
     }
+    public String getPaymentStatus() {
+        return paymentStatus;
+    }
+
+    public void setPaymentStatus(String paymentStatus) {
+        this.paymentStatus = paymentStatus;
+    }
+
 }

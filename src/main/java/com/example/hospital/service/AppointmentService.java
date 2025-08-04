@@ -30,4 +30,6 @@ public interface AppointmentService {
     ResponseEntity<ResponseStructure<List<Appointment>>> getAppointmentsByDoctor(String doctorName);
 
     ResponseEntity<ResponseStructure<Appointment>> checkInAppointment(Long appointmentId);
+    ResponseEntity<ResponseStructure<List<AppointmentResponseDto>>> getConsultationHistoryByPatientId(int patientId);
+
 }

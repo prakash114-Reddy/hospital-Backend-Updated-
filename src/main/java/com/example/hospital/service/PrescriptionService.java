@@ -4,17 +4,18 @@ import java.util.List;
 
 import org.springframework.http.ResponseEntity;
 
-import com.example.hospital.entity.Prescription;
+import com.example.hospital.dto.PrescriptionDto;
 import com.example.hospital.utility.ResponseStructure;
 
 public interface PrescriptionService {
-	ResponseEntity<ResponseStructure<Prescription>> savePrescription(Long appointmentId, Prescription prescription);
 
-	ResponseEntity<ResponseStructure<List<Prescription>>> getAllPrescriptions();
+    ResponseEntity<ResponseStructure<PrescriptionDto>> savePrescription(Long appointmentId, PrescriptionDto dto);
 
-	ResponseEntity<ResponseStructure<Prescription>> getPrescriptionById(Long id);
+    ResponseEntity<ResponseStructure<List<PrescriptionDto>>> getAllPrescriptions();
 
-	ResponseEntity<ResponseStructure<Prescription>> deletePrescription(Long id);
-	ResponseEntity<ResponseStructure<List<Prescription>>> getPrescriptionsByPatientId(Long patientId);
+    ResponseEntity<ResponseStructure<PrescriptionDto>> getPrescriptionById(Long id);
 
+    ResponseEntity<ResponseStructure<PrescriptionDto>> deletePrescription(Long id);
+
+    ResponseEntity<ResponseStructure<List<PrescriptionDto>>> getPrescriptionsByPatientId(Long patientId);
 }

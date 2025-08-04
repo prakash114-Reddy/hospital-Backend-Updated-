@@ -63,6 +63,12 @@ public class AppointmentController {
     public ResponseEntity<ResponseStructure<List<AppointmentResponseDto>>> getDoctorAppointments() {
         return appointmentService.getAppointmentsForLoggedInDoctor();
     }
+    @GetMapping("/consultation-history/{patientId}")
+    public ResponseEntity<ResponseStructure<List<AppointmentResponseDto>>> getConsultationHistory(
+            @PathVariable int patientId) {
+        return appointmentService.getConsultationHistoryByPatientId(patientId);
+    }
+
 
    
 

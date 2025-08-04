@@ -3,6 +3,9 @@ package com.example.hospital.entity;
 
 import java.time.LocalDate;
 import java.time.LocalTime;
+import java.util.List;
+
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -11,6 +14,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 
 @Entity
@@ -37,7 +41,9 @@ public class Appointment {
 
     @ManyToOne
     @JoinColumn(name = "patient_id")
+    @JsonIgnoreProperties({"appointments", "user"}) 
     private Patient patient;
+
 
     @ManyToOne
     @JoinColumn(name = "doctor_id")
@@ -45,6 +51,10 @@ public class Appointment {
     
     @Column
     private Boolean checkedIn = false;
+
+    @OneToMany(mappedBy = "appointment")
+    @JsonIgnoreProperties("appointment") // Ignore back reference
+    private List<Bill> bills;
 
     // Constructors
     public Appointment() {}
@@ -121,18 +131,15 @@ public class Appointment {
         this.checkedIn = checkedIn;
     }
 
-	public String getStatus() {
-		// TODO Auto-generated method stub
-		return null;
-	}
-
+	
 	public String getDiagnosis() {
-		// TODO Auto-generated method stub
-		return null;
+	    return diagnosis;
 	}
 
 	public String getPrescription() {
-		// TODO Auto-generated method stub
-		return null;
+	    return prescription;
 	}
+
+
+	
 }

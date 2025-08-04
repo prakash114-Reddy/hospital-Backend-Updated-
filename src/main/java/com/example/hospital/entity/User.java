@@ -37,6 +37,7 @@ public class User {
 	private Doctor doctor;
 
 	@OneToOne(mappedBy = "user", cascade = CascadeType.ALL)
+	@JsonIgnore
 	private Patient patient;
 
 	// --- Getters and Setters ---

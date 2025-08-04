@@ -37,9 +37,12 @@ public class Patient {
     @ManyToOne
     @JoinColumn(name = "doctor_id") // foreign key in patients table
     private Doctor doctor;
-    @OneToOne
+    
+    @OneToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "user_id")
+    @JsonIgnore
     private User user;
+;
 
 
     @OneToMany(mappedBy = "patient", cascade = CascadeType.ALL)

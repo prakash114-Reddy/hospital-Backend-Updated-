@@ -252,7 +252,30 @@ public class AppointmentServiceImpl implements AppointmentService {
         dto.setAppointmentDate(appointment.getAppointmentDate());
         dto.setAppointmentTime(appointment.getAppointmentTime());
         dto.setReason(appointment.getReason());
-        dto.setStatus(appointment.getStatus());
+       
         return dto;
     }
+    @Override
+    public ResponseEntity<ResponseStructure<List<AppointmentResponseDto>>> getConsultationHistoryByPatientId(int patientId) {
+        Patient patient = patientRepository.findById(patientId)
+            .orElseThrow(() -> new NoDataFoundInDatabaseException("Patient not found with ID: " + patientId));
+
+        List<Appointment> appointments = appointmentRepository.findByPatientPatientId(patientId);
+
+        if (appointments.isEmpty()) {
+            throw new NoDataFoundInDatabaseException("No consultation history found for patient ID: " + patientId);
+        }
+
+        List<AppointmentResponseDto> dtoList = appointments.stream()
+            .map(this::mapToAppointmentResponseDto)
+            .collect(Collectors.toList());
+
+        ResponseStructure<List<AppointmentResponseDto>> response = new ResponseStructure<>();
+        response.setStatuscode(HttpStatus.OK.value());
+        response.setMessage("Consultation history fetched successfully");
+        response.setData(dtoList);
+
+        return new ResponseEntity<>(response, HttpStatus.OK);
+    }
+
 } 

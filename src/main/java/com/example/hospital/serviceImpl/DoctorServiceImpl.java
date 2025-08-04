@@ -112,4 +112,22 @@ public class DoctorServiceImpl implements DoctorService {
             return new ResponseEntity<>(responseStructure, HttpStatus.OK);
         }
     }
+    @Override
+    public ResponseEntity<ResponseStructure<Doctor>> getDoctorByUsername(String username) {
+        Optional<Doctor> optional = doctorRepository.findByUserUsername(username);
+
+        if (optional.isEmpty()) {
+            throw new DoctorNotFoundException("Doctor not found with username: " + username);
+        }
+
+        Doctor doctor = optional.get();
+
+        ResponseStructure<Doctor> response = new ResponseStructure<>();
+        response.setStatuscode(HttpStatus.OK.value());
+        response.setMessage("Doctor fetched successfully by username");
+        response.setData(doctor);
+
+        return new ResponseEntity<>(response, HttpStatus.OK);
+    }
+
 }

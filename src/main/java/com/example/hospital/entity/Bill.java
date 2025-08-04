@@ -2,6 +2,9 @@ package com.example.hospital.entity;
 
 import jakarta.persistence.*;
 import java.time.LocalDate;
+
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
@@ -18,9 +21,14 @@ public class Bill {
     private Double totalAmount;
 
     private LocalDate billingDate;
+    @Column(nullable = false)
+    private String paymentStatus = "PENDING"; // Default status
 
-    @OneToOne
+
+
+    @ManyToOne
     @JoinColumn(name = "appointment_id")
+    @JsonIgnoreProperties({"bills", "patient", "doctor"})  // Prevent recursion
     private Appointment appointment;
 
     // Constructors
@@ -90,4 +98,12 @@ public class Bill {
     public Appointment getAppointment() {
         return appointment;
     }
+    public String getPaymentStatus() {
+        return paymentStatus;
+    }
+
+    public void setPaymentStatus(String paymentStatus) {
+        this.paymentStatus = paymentStatus;
+    }
+
 }

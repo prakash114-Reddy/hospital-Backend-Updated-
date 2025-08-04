@@ -27,11 +27,10 @@ public class DoctorController {
     // ✅ NEW: Get doctor details for currently logged-in user
     @GetMapping("/me")
     public ResponseEntity<ResponseStructure<Doctor>> getLoggedInDoctor() {
-        // Get username/email from Spring Security
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
-        String email = authentication.getName(); // assuming username = email
+        String username = authentication.getName(); // ✅ use username, not email
 
-        Optional<Doctor> doctorOpt = doctorRepository.findByUserUsername(email);
+        Optional<Doctor> doctorOpt = doctorRepository.findByUserUsername(username);
 
         ResponseStructure<Doctor> response = new ResponseStructure<>();
 
@@ -42,11 +41,12 @@ public class DoctorController {
             return ResponseEntity.ok(response);
         } else {
             response.setStatuscode(404);
-            response.setMessage("Doctor not found for email: " + email);
+            response.setMessage("Doctor not found for username: " + username);
             response.setData(null);
             return ResponseEntity.status(404).body(response);
         }
     }
+
 
     // Create doctor
     @PostMapping
@@ -79,4 +79,9 @@ public class DoctorController {
             @RequestBody Doctor doctor) {
         return doctorService.updateDoctor(doctorId, doctor);
     }
+    @GetMapping("/username/{username}")
+    public ResponseEntity<ResponseStructure<Doctor>> getDoctorByUsername(@PathVariable String username) {
+        return doctorService.getDoctorByUsername(username);
+    }
+
 }

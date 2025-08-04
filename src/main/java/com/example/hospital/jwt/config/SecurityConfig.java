@@ -12,6 +12,7 @@ import org.springframework.security.authentication.dao.DaoAuthenticationProvider
 import org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration;
 import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.config.annotation.web.configuration.WebSecurityCustomizer; // Import this
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -67,6 +68,26 @@ public class SecurityConfig {
         return new CorsFilter(source);
     }
 
+    // ⭐ NEW BEAN: To completely ignore certain paths from the security filter chain
+    @Bean
+    public WebSecurityCustomizer webSecurityCustomizer() {
+        return (web) -> web.ignoring().requestMatchers(
+            "/api/payments/create-order", // ⭐ Explicitly ignore this path
+            "/auth/**", // Your existing public paths can also be here
+            "/api/auth/**",
+            "/genToken",
+            "/api/patients/**",
+            "/api/doctors/**",
+            "/api/appointments/**",
+            "/api/contact/**",
+            "/api/medicines/**",
+            "/api/otp/**",
+            "/api/superadmin/**"
+            // You can also add other static resources if they are not picked up elsewhere
+            // "/images/**", "/js/**", "/css/**", "/favicon.ico"
+        );
+    }
+
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         return http
@@ -75,26 +96,12 @@ public class SecurityConfig {
                 .csrf(csrf -> csrf.disable())
                 .formLogin(form -> form.disable())
                 .httpBasic(basic -> basic.disable())
-                .authorizeHttpRequests(auth -> auth
-                        .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll() // Allow preflight requests
-                        .requestMatchers(
-                                "/auth/**",
-                                "/api/auth/**",
-                                "/genToken", // If this is a login endpoint, keep it permitAll
-                                "/api/patients/**", // If patients can register/view public data without auth
-                                "/api/doctors/**",  // If doctors can view public info without auth
-                                "/api/appointments/**", // If booking appointments is public
-                                "/api/contact/**",
-                                "/api/payment/**", // If payment callback is unauthenticated
-                                "/api/medicines/**", // If medicine list is public
-                                "/api/otp/**",
-                                "/api/superadmin/**"// ✨ Keep OTP endpoints permitAll
-                             
-                        ).permitAll()
-                        // ✅ REMOVED "/api/users/**" from permitAll().
-                        // Now, /api/users endpoints will require authentication.
-                        .anyRequest().authenticated() // All other requests require authentication
-                )
+                .authorizeHttpRequests(auth -> {
+                    // Always permit OPTIONS requests (preflight) - still good practice
+                    auth.requestMatchers(HttpMethod.OPTIONS, "/**").permitAll();
+                    // All other requests require authentication
+                    auth.anyRequest().authenticated();
+                })
                 .sessionManagement(sess -> sess.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authenticationProvider(authenticationProvider())
                 .addFilterBefore(jwtAuthFilter, UsernamePasswordAuthenticationFilter.class)

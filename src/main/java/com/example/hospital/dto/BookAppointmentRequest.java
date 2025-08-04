@@ -1,59 +1,52 @@
 package com.example.hospital.dto;
 
 public class BookAppointmentRequest {
+
     private int doctorId;
     private int patientId;
     private String appointmentDate;
     private String appointmentTime;
     private String reason;
-    private String paymentMethod;
+    private String paymentMethod; // ONLINE / PAY_LATER
 
-    // ✅ Add Getters and Setters
-    public int getDoctorId() {
-        return doctorId;
-    }
+    // New fields for Razorpay
+    private double amount;
+    private String paymentStatus;        // PAID / PENDING
+    private String razorpayPaymentId;
+    private String razorpayOrderId;
+    private String razorpaySignature;
 
-    public void setDoctorId(int doctorId) {
-        this.doctorId = doctorId;
-    }
+    // Getters and Setters
+    public int getDoctorId() { return doctorId; }
+    public void setDoctorId(int doctorId) { this.doctorId = doctorId; }
 
-    public int getPatientId() {
-        return patientId;
-    }
+    public int getPatientId() { return patientId; }
+    public void setPatientId(int patientId) { this.patientId = patientId; }
 
-    public void setPatientId(int patientId) {
-        this.patientId = patientId;
-    }
+    public String getAppointmentDate() { return appointmentDate; }
+    public void setAppointmentDate(String appointmentDate) { this.appointmentDate = appointmentDate; }
 
-    public String getAppointmentDate() {
-        return appointmentDate;
-    }
+    public String getAppointmentTime() { return appointmentTime; }
+    public void setAppointmentTime(String appointmentTime) { this.appointmentTime = appointmentTime; }
 
-    public void setAppointmentDate(String appointmentDate) {
-        this.appointmentDate = appointmentDate;
-    }
+    public String getReason() { return reason; }
+    public void setReason(String reason) { this.reason = reason; }
 
-    public String getAppointmentTime() {
-        return appointmentTime;
-    }
+    public String getPaymentMethod() { return paymentMethod; }
+    public void setPaymentMethod(String paymentMethod) { this.paymentMethod = paymentMethod; }
 
-    public void setAppointmentTime(String appointmentTime) {
-        this.appointmentTime = appointmentTime;
-    }
+    public double getAmount() { return amount; }
+    public void setAmount(double amount) { this.amount = amount; }
 
-    public String getReason() {
-        return reason;
-    }
+    public String getPaymentStatus() { return paymentStatus; }
+    public void setPaymentStatus(String paymentStatus) { this.paymentStatus = paymentStatus; }
 
-    public void setReason(String reason) {
-        this.reason = reason;
-    }
+    public String getRazorpayPaymentId() { return razorpayPaymentId; }
+    public void setRazorpayPaymentId(String razorpayPaymentId) { this.razorpayPaymentId = razorpayPaymentId; }
 
-    public String getPaymentMethod() {
-        return paymentMethod;
-    }
+    public String getRazorpayOrderId() { return razorpayOrderId; }
+    public void setRazorpayOrderId(String razorpayOrderId) { this.razorpayOrderId = razorpayOrderId; }
 
-    public void setPaymentMethod(String paymentMethod) {
-        this.paymentMethod = paymentMethod;
-    }
+    public String getRazorpaySignature() { return razorpaySignature; }
+    public void setRazorpaySignature(String razorpaySignature) { this.razorpaySignature = razorpaySignature; }
 }

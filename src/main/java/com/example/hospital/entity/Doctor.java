@@ -3,6 +3,8 @@ package com.example.hospital.entity;
 import java.time.LocalTime;
 
 import jakarta.persistence.*;
+import com.fasterxml.jackson.annotation.JsonBackReference; // Add this import
+import com.fasterxml.jackson.annotation.JsonIgnore; // Add this import
 
 @Entity
 @Table(name = "doctor")
@@ -22,10 +24,14 @@ public class Doctor {
     private int experience;
 
     @Column(nullable = false)
+    private double consultationFee; // ⭐ ADD THIS FIELD ⭐
+
+    @Column(nullable = false)
     private LocalTime timings;
 
     @OneToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "user_id")
+    @JsonBackReference // ⭐ ADD THIS TO PREVENT INFINITE RECURSION if User also references Doctor ⭐
     private User user;
 
     // Getters and Setters
@@ -50,7 +56,7 @@ public class Doctor {
         return specialization;
     }
 
-    public void setSpecialization(String specialization) {
+    public  void setSpecialization(String specialization) {
         this.specialization = specialization;
     }
 
@@ -60,6 +66,15 @@ public class Doctor {
 
     public void setExperience(int experience) {
         this.experience = experience;
+    }
+
+    // ⭐ NEW GETTER AND SETTER FOR CONSULTATION FEE ⭐
+    public double getConsultationFee() {
+        return consultationFee;
+    }
+
+    public void setConsultationFee(double consultationFee) {
+        this.consultationFee = consultationFee;
     }
 
     public LocalTime getTimings() {

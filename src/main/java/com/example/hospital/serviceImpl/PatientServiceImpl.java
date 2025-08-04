@@ -17,6 +17,8 @@ import com.example.hospital.exception.NoDataFoundInDatabaseException;
 import com.example.hospital.exception.UserNotFoundException;
 import com.example.hospital.repository.AppointmentRepository;
 import com.example.hospital.repository.PatientRepository;
+import com.example.hospital.repository.PrescriptionRepository;
+import com.example.hospital.repository.UserRepository;
 import com.example.hospital.service.PatientService;
 import com.example.hospital.utility.ResponseStructure;
 
@@ -26,8 +28,20 @@ public class PatientServiceImpl implements PatientService {
     @Autowired
     private PatientRepository patientRepository;
 
+    @Autowired
+    private UserRepository userRepository;
+
+    @Autowired
+    private AppointmentRepository appointmentRepository;
+
+    @Autowired
+    private PrescriptionRepository prescriptionRepository;
+
     @Override
     public ResponseEntity<ResponseStructure<Patient>> savePatient(Patient patient) {
+        if (patient.getUser() != null) {
+            patient.setUser(userRepository.save(patient.getUser()));
+        }
         Patient savedPatient = patientRepository.save(patient);
         ResponseStructure<Patient> response = new ResponseStructure<>();
         response.setStatuscode(HttpStatus.CREATED.value());
@@ -36,10 +50,9 @@ public class PatientServiceImpl implements PatientService {
         return new ResponseEntity<>(response, HttpStatus.CREATED);
     }
 
-    // ✅ UPDATED: This now returns DTOs
+    @Override
     public ResponseEntity<ResponseStructure<List<PatientResponseDto>>> getAllPatients() {
         List<Patient> patients = patientRepository.findAll();
-
         if (patients.isEmpty()) {
             throw new NoDataFoundInDatabaseException("No patients found");
         }
@@ -53,7 +66,6 @@ public class PatientServiceImpl implements PatientService {
             dto.setPhone(String.valueOf(patient.getPhone()));
             dto.setAddress(patient.getAddress());
             dto.setRegisteredDate(patient.getRegisteredDate().toString());
-            dto.setUsername(null); // or extract from related entity if available
             return dto;
         }).collect(Collectors.toList());
 
@@ -61,7 +73,6 @@ public class PatientServiceImpl implements PatientService {
         response.setStatuscode(HttpStatus.OK.value());
         response.setMessage("List of patients retrieved");
         response.setData(dtoList);
-
         return new ResponseEntity<>(response, HttpStatus.OK);
     }
 
@@ -71,11 +82,10 @@ public class PatientServiceImpl implements PatientService {
         if (optional.isEmpty()) {
             throw new UserNotFoundException("Patient with ID " + patientId + " not found");
         }
-        Patient patient = optional.get();
         ResponseStructure<Patient> response = new ResponseStructure<>();
         response.setStatuscode(HttpStatus.OK.value());
         response.setMessage("Patient found successfully");
-        response.setData(patient);
+        response.setData(optional.get());
         return new ResponseEntity<>(response, HttpStatus.OK);
     }
 
@@ -85,12 +95,11 @@ public class PatientServiceImpl implements PatientService {
         if (optional.isEmpty()) {
             throw new UserNotFoundException("Patient with ID " + patientId + " not found for deletion");
         }
-        Patient existingPatient = optional.get();
-        patientRepository.delete(existingPatient);
+        patientRepository.delete(optional.get());
         ResponseStructure<Patient> response = new ResponseStructure<>();
         response.setStatuscode(HttpStatus.OK.value());
         response.setMessage("Patient deleted successfully");
-        response.setData(existingPatient);
+        response.setData(optional.get());
         return new ResponseEntity<>(response, HttpStatus.OK);
     }
 
@@ -100,7 +109,7 @@ public class PatientServiceImpl implements PatientService {
         if (optional.isEmpty()) {
             throw new UserNotFoundException("Patient with ID " + patientId + " not found for update");
         }
-        patient.setPatientId(patientId); // update by ID
+        patient.setPatientId(patientId);
         Patient updatedPatient = patientRepository.save(patient);
         ResponseStructure<Patient> response = new ResponseStructure<>();
         response.setStatuscode(HttpStatus.OK.value());
@@ -108,12 +117,17 @@ public class PatientServiceImpl implements PatientService {
         response.setData(updatedPatient);
         return new ResponseEntity<>(response, HttpStatus.OK);
     }
-    @Autowired
-    private AppointmentRepository appointmentRepository;
 
+    /**
+     * TEMP FIX: return ALL appointments for the patient (even if diagnosis/prescription are null).
+     */
+    @Override
     public List<MedicalRecordResponseDto> getMedicalHistoryByPatientId(int patientId) {
-        List<Appointment> appointments = appointmentRepository
-            .findByPatientPatientIdAndDiagnosisIsNotNullAndPrescriptionIsNotNull(patientId);
+        List<Appointment> appointments = appointmentRepository.findByPatientPatientId(patientId);
+
+        if (appointments.isEmpty()) {
+            throw new NoDataFoundInDatabaseException("No appointments found for patient ID " + patientId);
+        }
 
         return appointments.stream().map(appointment -> {
             MedicalRecordResponseDto dto = new MedicalRecordResponseDto();
@@ -121,17 +135,17 @@ public class PatientServiceImpl implements PatientService {
             dto.setAppointmentDate(appointment.getAppointmentDate());
             dto.setAppointmentTime(appointment.getAppointmentTime());
             dto.setReason(appointment.getReason());
-            dto.setDiagnosis(appointment.getDiagnosis());
-            dto.setPrescription(appointment.getPrescription());
+            dto.setDiagnosis(appointment.getDiagnosis() != null ? appointment.getDiagnosis() : "N/A");
+            dto.setPrescription(appointment.getPrescription() != null ? appointment.getPrescription() : "N/A");
             return dto;
         }).toList();
     }
+
     @Override
     public ResponseEntity<ResponseStructure<Patient>> getPatientByUsername(String username) {
-        Patient patient = patientRepository.findByUsername(username); // You must create this method
-        if (patient == null) {
-            throw new RuntimeException("Patient not found");
-        }
+        Patient patient = patientRepository.findByUsername(username)
+                .orElseThrow(() -> new UserNotFoundException("Patient not found with username: " + username));
+
         ResponseStructure<Patient> response = new ResponseStructure<>();
         response.setStatuscode(HttpStatus.OK.value());
         response.setMessage("Patient found");
@@ -139,5 +153,24 @@ public class PatientServiceImpl implements PatientService {
         return ResponseEntity.ok(response);
     }
 
+    @Override
+    public ResponseEntity<ResponseStructure<Object>> getPatientRecords(int patientId) {
+        Patient patient = patientRepository.findById(patientId)
+                .orElseThrow(() -> new UserNotFoundException("Patient with ID " + patientId + " not found"));
 
+        List<Appointment> appointments = appointmentRepository.findByPatientPatientId(patientId);
+        var prescriptions = prescriptionRepository.findByAppointment_Patient_PatientId(patientId);
+
+        var data = new java.util.HashMap<String, Object>();
+        data.put("patientName", patient.getFullName());
+        data.put("appointments", appointments);
+        data.put("prescriptions", prescriptions);
+
+        ResponseStructure<Object> response = new ResponseStructure<>();
+        response.setStatuscode(HttpStatus.OK.value());
+        response.setMessage("Patient records fetched successfully");
+        response.setData(data);
+
+        return ResponseEntity.ok(response);
+    }
 }

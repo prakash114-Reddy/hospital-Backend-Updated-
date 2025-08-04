@@ -1,13 +1,12 @@
 package com.example.hospital.repository;
 
-import java.util.List;
-
+import com.example.hospital.entity.Prescription;
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.example.hospital.entity.Prescription;
+import java.util.List;
 
-public interface PrescriptionRepository extends JpaRepository<Prescription, Long>{
+public interface PrescriptionRepository extends JpaRepository<Prescription, Long> {
 
-	List<Prescription> findByAppointmentAppointmentId(Long appointmentId);
-
+    // Patient.patientId is int in your entity, hence int here
+    List<Prescription> findByAppointment_Patient_PatientId(int patientId);
 }

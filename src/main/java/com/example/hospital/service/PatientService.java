@@ -11,18 +11,26 @@ import com.example.hospital.utility.ResponseStructure;
 
 public interface PatientService {
 
-	public ResponseEntity<ResponseStructure<Patient>> savePatient(Patient patient);
+    ResponseEntity<ResponseStructure<Patient>> savePatient(Patient patient);
 
-	public ResponseEntity<ResponseStructure<List<PatientResponseDto>>> getAllPatients();
+    ResponseEntity<ResponseStructure<List<PatientResponseDto>>> getAllPatients();
 
+    ResponseEntity<ResponseStructure<Patient>> getPatientById(int patientId);
 
-	public ResponseEntity<ResponseStructure<Patient>> getPatientById(int patientId);
+    ResponseEntity<ResponseStructure<Patient>> deletePatientById(int patientId);
 
-	public ResponseEntity<ResponseStructure<Patient>> deletePatientById(int patientId);
+    ResponseEntity<ResponseStructure<Patient>> updatePatient(int patientId, Patient patient);
 
-	public ResponseEntity<ResponseStructure<Patient>> updatePatient(int patientId, Patient patient);
+    /**
+     * Returns all appointments (with or without diagnosis/prescription)
+     * mapped into MedicalRecordResponseDto.
+     */
+    List<MedicalRecordResponseDto> getMedicalHistoryByPatientId(int patientId);
 
-	public List<MedicalRecordResponseDto> getMedicalHistoryByPatientId(int patientId);
-	ResponseEntity<ResponseStructure<Patient>> getPatientByUsername(String username);
+    ResponseEntity<ResponseStructure<Patient>> getPatientByUsername(String username);
 
+    /**
+     * Returns a combined record of appointments + prescriptions for the given patient.
+     */
+    ResponseEntity<ResponseStructure<Object>> getPatientRecords(int patientId);
 }
