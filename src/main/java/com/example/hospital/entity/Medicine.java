@@ -18,6 +18,8 @@ public class Medicine {
 
     @Column(nullable = false)
     private Double price;
+    @Column(nullable = false)
+    private int quantity;
 
     // Getters and setters
     public int getId() {
@@ -51,4 +53,12 @@ public class Medicine {
     public void setPrice(Double price) {
         this.price = price;
     }
+
+public int getQuantity() {
+    return quantity;
+}
+
+public void setQuantity(int quantity) {
+    this.quantity = quantity;
+}
 }
