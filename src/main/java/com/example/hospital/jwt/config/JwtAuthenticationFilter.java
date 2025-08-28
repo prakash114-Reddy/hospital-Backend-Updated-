@@ -106,15 +106,15 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
         filterChain.doFilter(request, response);
     }
 
+    
     @Override
     protected boolean shouldNotFilter(HttpServletRequest request) throws ServletException {
         String path = request.getRequestURI();
-        // Log the path being checked
-        logger.debug("JwtAuthenticationFilter: Checking shouldNotFilter for path: {}", path); // Debug log
 
-        // Keep permitAll paths here to skip JWT filter for them
-        return path.equals("/api/appointments/book") ||
-               path.startsWith("/api/auth/") ||
-               path.startsWith("/api/otp/"); // ✅ Ensure OTP paths are also not filtered by JWT
+        // Only skip JWT filter for truly public endpoints
+        return path.startsWith("/api/auth/")
+            || path.startsWith("/api/otp/")
+            || path.startsWith("/api/payments/");
+        // ❌ Removed: "/api/appointments/book"
     }
 }

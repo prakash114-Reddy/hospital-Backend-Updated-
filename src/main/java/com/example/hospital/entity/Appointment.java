@@ -1,4 +1,3 @@
-
 package com.example.hospital.entity;
 
 import java.time.LocalDate;
@@ -25,32 +24,32 @@ public class Appointment {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long appointmentId;
 
+    @Column(name = "appointment_date")
     private LocalDate appointmentDate;
+
+    @Column(name = "appointment_time")
     private LocalTime appointmentTime;
 
+    @Column
     private String reason;
-    @Column
-    private String diagnosis;
 
-    @Column
-    private String prescription;
+   
+   
 
-
-    @Column
-    private Boolean cancelled = false; // ✅ Changed to Boolean to handle null values
+   
+    @Column(name = "booking_date")
+    private LocalDate bookingDate; // ✅ New column for appointment booking date
 
     @ManyToOne
     @JoinColumn(name = "patient_id")
-    @JsonIgnoreProperties({"appointments", "user"}) 
+    @JsonIgnoreProperties({"appointments", "user"})
     private Patient patient;
-
 
     @ManyToOne
     @JoinColumn(name = "doctor_id")
     private Doctor doctor;
-    
-    @Column
-    private Boolean checkedIn = false;
+
+  
 
     @OneToMany(mappedBy = "appointment")
     @JsonIgnoreProperties("appointment") // Ignore back reference
@@ -100,12 +99,16 @@ public class Appointment {
         this.reason = reason;
     }
 
-    public Boolean getCancelled() { // ✅ Updated to Boolean
-        return cancelled;
+   
+
+  
+
+    public LocalDate getBookingDate() {
+        return bookingDate;
     }
 
-    public void setCancelled(Boolean cancelled) { // ✅ Updated to Boolean
-        this.cancelled = cancelled;
+    public void setBookingDate(LocalDate bookingDate) {
+        this.bookingDate = bookingDate;
     }
 
     public Patient getPatient() {
@@ -123,23 +126,14 @@ public class Appointment {
     public void setDoctor(Doctor doctor) {
         this.doctor = doctor;
     }
-    public Boolean getCheckedIn() {
-        return checkedIn;
+
+   
+
+    public List<Bill> getBills() {
+        return bills;
     }
 
-    public void setCheckedIn(Boolean checkedIn) {
-        this.checkedIn = checkedIn;
+    public void setBills(List<Bill> bills) {
+        this.bills = bills;
     }
-
-	
-	public String getDiagnosis() {
-	    return diagnosis;
-	}
-
-	public String getPrescription() {
-	    return prescription;
-	}
-
-
-	
 }

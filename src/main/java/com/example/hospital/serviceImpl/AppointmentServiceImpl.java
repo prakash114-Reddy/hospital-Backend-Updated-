@@ -2,6 +2,8 @@ package com.example.hospital.serviceImpl;
 
 import java.time.LocalDate;
 import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import java.util.stream.Collectors;
@@ -55,6 +57,7 @@ public class AppointmentServiceImpl implements AppointmentService {
 
         appointment.setDoctor(doctor);
         appointment.setPatient(patient);
+        appointment.setBookingDate(LocalDate.now());
 
         Appointment savedAppointment = appointmentRepository.save(appointment);
 
@@ -80,6 +83,11 @@ public class AppointmentServiceImpl implements AppointmentService {
         appointment.setAppointmentDate(LocalDate.parse(request.getAppointmentDate()));
         appointment.setAppointmentTime(LocalTime.parse(request.getAppointmentTime()));
         appointment.setReason(request.getReason());
+
+        // ✅ Set booking date when appointment is booked
+        appointment.setBookingDate(LocalDate.now());
+
+        
 
         Appointment saved = appointmentRepository.save(appointment);
 
@@ -109,7 +117,7 @@ public class AppointmentServiceImpl implements AppointmentService {
             dto.setAppointmentDate(appointment.getAppointmentDate());
             dto.setAppointmentTime(appointment.getAppointmentTime());
             dto.setReason(appointment.getReason());
-            dto.setCancelled(Boolean.TRUE.equals(appointment.getCancelled()));
+           
             return dto;
         }).toList();
 
@@ -173,7 +181,7 @@ public class AppointmentServiceImpl implements AppointmentService {
         Appointment appointment = appointmentRepository.findById(appointmentId)
                 .orElseThrow(() -> new NoDataFoundInDatabaseException("Appointment not found with ID: " + appointmentId));
 
-        appointment.setCancelled(true);
+       
 
         Appointment updated = appointmentRepository.save(appointment);
 
@@ -206,7 +214,7 @@ public class AppointmentServiceImpl implements AppointmentService {
         Appointment appointment = appointmentRepository.findById(appointmentId)
                 .orElseThrow(() -> new NoDataFoundInDatabaseException("Appointment not found with ID: " + appointmentId));
 
-        appointment.setCheckedIn(true);
+       
 
         Appointment updated = appointmentRepository.save(appointment);
 
@@ -278,4 +286,52 @@ public class AppointmentServiceImpl implements AppointmentService {
         return new ResponseEntity<>(response, HttpStatus.OK);
     }
 
+    @Override
+    public ResponseEntity<ResponseStructure<List<String>>> getAvailableTimeSlots(int doctorId, LocalDate date) {
+        ResponseStructure<List<String>> responseStructure = new ResponseStructure<>();
+        try {
+            Doctor doctor = doctorRepository.findById(doctorId)
+                    .orElseThrow(() -> new IllegalArgumentException("Doctor not found"));
+
+            LocalTime startTime = LocalTime.of(9, 0);
+            LocalTime endTime = LocalTime.of(17, 0);
+            int intervalMinutes = 15;
+
+            List<LocalTime> allPossibleSlots = new ArrayList<>();
+            for (LocalTime time = startTime; time.isBefore(endTime); time = time.plusMinutes(intervalMinutes)) {
+                allPossibleSlots.add(time);
+            }
+
+            List<Appointment> existingAppointments =
+                    appointmentRepository.findByDoctor_DoctorIdAndAppointmentDate(doctorId, date);
+
+            List<LocalTime> bookedTimes = existingAppointments.stream()
+                    .map(Appointment::getAppointmentTime)
+                    .collect(Collectors.toList());
+
+            DateTimeFormatter formatter = DateTimeFormatter.ofPattern("HH:mm");
+
+            // ✅ Compare LocalTime objects, not strings
+            List<String> availableSlots = allPossibleSlots.stream()
+                    .filter(slot -> !bookedTimes.contains(slot))
+                    .map(slot -> slot.format(formatter))
+                    .collect(Collectors.toList());
+
+            responseStructure.setStatuscode(HttpStatus.OK.value());
+            responseStructure.setMessage("Available time slots fetched successfully.");
+            responseStructure.setData(availableSlots);
+
+            return new ResponseEntity<>(responseStructure, HttpStatus.OK);
+        } catch (IllegalArgumentException e) {
+            responseStructure.setStatuscode(HttpStatus.NOT_FOUND.value());
+            responseStructure.setMessage("Error: " + e.getMessage());
+            responseStructure.setData(null);
+            return new ResponseEntity<>(responseStructure, HttpStatus.NOT_FOUND);
+        } catch (Exception e) {
+            responseStructure.setStatuscode(HttpStatus.INTERNAL_SERVER_ERROR.value());
+            responseStructure.setMessage("An unexpected error occurred.");
+            responseStructure.setData(null);
+            return new ResponseEntity<>(responseStructure, HttpStatus.INTERNAL_SERVER_ERROR);
+        }
+    }
 } 

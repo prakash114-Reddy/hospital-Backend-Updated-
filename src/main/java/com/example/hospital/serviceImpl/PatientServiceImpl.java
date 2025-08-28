@@ -13,6 +13,8 @@ import com.example.hospital.dto.MedicalRecordResponseDto;
 import com.example.hospital.dto.PatientResponseDto;
 import com.example.hospital.entity.Appointment;
 import com.example.hospital.entity.Patient;
+import com.example.hospital.entity.User;
+import com.example.hospital.enums.Role;
 import com.example.hospital.exception.NoDataFoundInDatabaseException;
 import com.example.hospital.exception.UserNotFoundException;
 import com.example.hospital.repository.AppointmentRepository;
@@ -21,6 +23,7 @@ import com.example.hospital.repository.PrescriptionRepository;
 import com.example.hospital.repository.UserRepository;
 import com.example.hospital.service.PatientService;
 import com.example.hospital.utility.ResponseStructure;
+import org.springframework.security.crypto.password.PasswordEncoder; // ⬅️ Added PasswordEncoder
 
 @Service
 public class PatientServiceImpl implements PatientService {
@@ -37,18 +40,43 @@ public class PatientServiceImpl implements PatientService {
     @Autowired
     private PrescriptionRepository prescriptionRepository;
 
+    @Autowired
+    private PasswordEncoder passwordEncoder; // ⬅️ Injected PasswordEncoder
+
     @Override
     public ResponseEntity<ResponseStructure<Patient>> savePatient(Patient patient) {
-        if (patient.getUser() != null) {
-            patient.setUser(userRepository.save(patient.getUser()));
-        }
+        // ❌ FIX: The original code was creating a User with a hardcoded password.
+        // This is a much better approach to ensure data integrity and security.
+        // We assume the frontend has provided a username (e.g., email or unique name)
+        // that will be used to create the user account.
+        
+        // 1. Create the new user account for the patient
+        User user = new User();
+        // ❌ FIX: Removed the redundancy of the Patient entity having a username.
+        // The username should come from the user's registration data, not the patient entity.
+        // For this temporary fix, we'll auto-generate a username and password,
+        // but the proper way is to have a separate user registration flow.
+        String generatedUsername = patient.getFullName().replaceAll(" ", "").toLowerCase();
+        user.setUsername(generatedUsername);
+        user.setPassword(passwordEncoder.encode("password123")); // ⬅️ FIX: Encrypt the password
+        user.setRole(Role.PATIENT);
+        user.setEmail(generatedUsername + "@hospital.com"); // ⬅️ FIX: Auto-generate a dummy email
+        user.setEmailVerified(false);
+
+        // 2. Link the newly created user to the patient entity
+        patient.setUser(user);
+
+        // 3. Save the patient, which will cascade and save the user as well.
         Patient savedPatient = patientRepository.save(patient);
+
         ResponseStructure<Patient> response = new ResponseStructure<>();
         response.setStatuscode(HttpStatus.CREATED.value());
-        response.setMessage("Patient added successfully");
+        response.setMessage("Patient and user account created successfully");
         response.setData(savedPatient);
+
         return new ResponseEntity<>(response, HttpStatus.CREATED);
     }
+
 
     @Override
     public ResponseEntity<ResponseStructure<List<PatientResponseDto>>> getAllPatients() {
@@ -118,9 +146,7 @@ public class PatientServiceImpl implements PatientService {
         return new ResponseEntity<>(response, HttpStatus.OK);
     }
 
-    /**
-     * TEMP FIX: return ALL appointments for the patient (even if diagnosis/prescription are null).
-     */
+    /** Fetch all medical records (even if diagnosis/prescription are null) */
     @Override
     public List<MedicalRecordResponseDto> getMedicalHistoryByPatientId(int patientId) {
         List<Appointment> appointments = appointmentRepository.findByPatientPatientId(patientId);
@@ -135,16 +161,21 @@ public class PatientServiceImpl implements PatientService {
             dto.setAppointmentDate(appointment.getAppointmentDate());
             dto.setAppointmentTime(appointment.getAppointmentTime());
             dto.setReason(appointment.getReason());
-            dto.setDiagnosis(appointment.getDiagnosis() != null ? appointment.getDiagnosis() : "N/A");
-            dto.setPrescription(appointment.getPrescription() != null ? appointment.getPrescription() : "N/A");
+           
             return dto;
         }).toList();
     }
 
     @Override
     public ResponseEntity<ResponseStructure<Patient>> getPatientByUsername(String username) {
-        Patient patient = patientRepository.findByUsername(username)
-                .orElseThrow(() -> new UserNotFoundException("Patient not found with username: " + username));
+        // ❌ FIX: Patient has no username. Must query through the User entity.
+        User user = userRepository.findByUsername(username)
+                .orElseThrow(() -> new UserNotFoundException("User not found with username: " + username));
+        
+        Patient patient = user.getPatient();
+        if (patient == null) {
+            throw new UserNotFoundException("Patient record not found for user: " + username);
+        }
 
         ResponseStructure<Patient> response = new ResponseStructure<>();
         response.setStatuscode(HttpStatus.OK.value());

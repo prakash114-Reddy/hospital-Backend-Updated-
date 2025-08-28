@@ -21,7 +21,7 @@ public class UserController {
     @Autowired
     private UserService userService;
 
-    @PreAuthorize("hasRole('SUPERADMIN')")
+    @PreAuthorize("hasRole('SUPERADMIN')")	
     @PostMapping
     public ResponseEntity<ResponseStructure<User>> saveUser(@RequestBody User user) {
         if (user.getRole() == Role.SUPERADMIN) {

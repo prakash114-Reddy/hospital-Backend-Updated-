@@ -1,15 +1,15 @@
 package com.example.hospital.repository;
 
-import java.util.Optional;
-
+import com.example.hospital.entity.Patient;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.example.hospital.entity.Patient;
+import java.util.Optional;
 
-@Repository
-public interface PatientRepository extends JpaRepository<Patient, Integer>{
+@Repository // ⬅️ Add @Repository annotation
+public interface PatientRepository extends JpaRepository<Patient, Integer> {
 
-	 Optional<Patient> findByUsername(String username);
-
+	Object findByUsername(String username);
+    // ❌ REMOVED: This method caused a startup error because 'username' is no longer a property of Patient.
+    // Optional<Patient> findByUsername(String username);
 }

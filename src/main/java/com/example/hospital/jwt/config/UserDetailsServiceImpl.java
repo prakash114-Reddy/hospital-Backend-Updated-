@@ -19,7 +19,7 @@ public class UserDetailsServiceImpl implements UserDetailsService {
         User user = userRepository.findByUsername(username)
                 .orElseThrow(() -> new UsernameNotFoundException("User not found: " + username));
 
-        // Use our CustomUserDetails
+        // ✅ This is the correct way to load the user and wrap them in your custom UserDetails.
         return new CustomUserDetails(user);
     }
 }

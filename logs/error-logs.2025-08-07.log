@@ -1,0 +1,1 @@
+2025-08-07 10:59:03 [http-nio-8081-exec-3] ERROR c.e.h.serviceImpl.PatientServiceImpl - Patient not found with ID: 100

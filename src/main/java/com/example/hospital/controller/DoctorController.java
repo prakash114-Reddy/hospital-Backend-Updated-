@@ -24,11 +24,13 @@ public class DoctorController {
     @Autowired
     private DoctorRepository doctorRepository;
 
-    // ✅ NEW: Get doctor details for currently logged-in user
+    /**
+     * ✅ Get the doctor details for the currently logged-in user.
+     */
     @GetMapping("/me")
     public ResponseEntity<ResponseStructure<Doctor>> getLoggedInDoctor() {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
-        String username = authentication.getName(); // ✅ use username, not email
+        String username = authentication.getName(); // Gets logged-in user's username
 
         Optional<Doctor> doctorOpt = doctorRepository.findByUserUsername(username);
 
@@ -47,41 +49,53 @@ public class DoctorController {
         }
     }
 
-
-    // Create doctor
+    /**
+     * Create a new doctor.
+     */
     @PostMapping
     public ResponseEntity<ResponseStructure<Doctor>> saveDoctor(@RequestBody Doctor doctor) {
         return doctorService.saveDoctor(doctor);
     }
 
-    // Get all doctors
+    /**
+     * Get all doctors.
+     */
     @GetMapping
     public ResponseEntity<ResponseStructure<List<Doctor>>> getAllDoctors() {
         return doctorService.getAllDoctors();
     }
 
-    // Get doctor by ID
+    /**
+     * Get doctor by ID.
+     */
     @GetMapping("/{doctorId}")
     public ResponseEntity<ResponseStructure<Doctor>> getDoctorById(@PathVariable int doctorId) {
         return doctorService.getDoctorById(doctorId);
     }
 
-    // Delete doctor by ID
+    /**
+     * Delete doctor by ID.
+     */
     @DeleteMapping("/{doctorId}")
     public ResponseEntity<ResponseStructure<Doctor>> deleteDoctorById(@PathVariable int doctorId) {
         return doctorService.deleteDoctorById(doctorId);
     }
 
-    // Update doctor
+    /**
+     * Update doctor details.
+     */
     @PutMapping("/{doctorId}")
     public ResponseEntity<ResponseStructure<Doctor>> updateDoctor(
             @PathVariable int doctorId,
             @RequestBody Doctor doctor) {
         return doctorService.updateDoctor(doctorId, doctor);
     }
+
+    /**
+     * Get doctor by username.
+     */
     @GetMapping("/username/{username}")
     public ResponseEntity<ResponseStructure<Doctor>> getDoctorByUsername(@PathVariable String username) {
         return doctorService.getDoctorByUsername(username);
     }
-
 }

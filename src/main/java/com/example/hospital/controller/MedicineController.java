@@ -27,7 +27,6 @@ public class MedicineController {
 
     @Autowired
     private MedicineProducer kafkaProducer;
-
     @PostMapping("/upload")
     public ResponseEntity<String> uploadCSV(@RequestParam("file") MultipartFile file) {
         if (file.isEmpty()) {
@@ -45,23 +44,35 @@ public class MedicineController {
             for (String[] row : rows) {
                 rowNum++;
 
-                if (row.length != 4) {
+                if (row.length != 9) {
                     return ResponseEntity.badRequest().body("❌ Error: Invalid format at row " + rowNum + ": " + Arrays.toString(row));
                 }
 
                 try {
-                    String name = row[0].trim();
-                    String type = row[1].trim();
+                    int id = Integer.parseInt(row[0].trim());
+                    String name = row[1].trim();
                     double price = Double.parseDouble(row[2].trim());
-                    int quantity = Integer.parseInt(row[3].trim());
+                    boolean isDiscontinued = Boolean.parseBoolean(row[3].trim());
+                    String manufacturerName = row[4].trim();
+                    String type = row[5].trim();
+                    String packSizeLabel = row[6].trim();
+                    String shortComp1 = row[7].trim();
+                    String shortComp2 = row[8].trim();
 
+                    // ✅ Check for duplicates (by name+type)
                     if (medicineRepository.existsByNameAndType(name, type)) {
                         duplicateCount++;
                         continue;
                     }
 
-                    // ✅ Send as CSV line string to Kafka
-                    String message = name + "," + type + "," + price + "," + quantity;
+                    // ✅ Send JSON instead of plain CSV
+                    String message = String.format(
+                            "{\"id\":%d,\"name\":\"%s\",\"price\":%.2f,\"isDiscontinued\":%b," +
+                            "\"manufacturerName\":\"%s\",\"type\":\"%s\",\"packSizeLabel\":\"%s\"," +
+                            "\"shortComposition1\":\"%s\",\"shortComposition2\":\"%s\"}",
+                            id, name, price, isDiscontinued, manufacturerName, type, packSizeLabel, shortComp1, shortComp2
+                    );
+
                     kafkaProducer.sendMedicineData(message);
                     sentCount++;
 
@@ -83,6 +94,7 @@ public class MedicineController {
                     .body("❌ Server error while processing file: " + e.getMessage());
         }
     }
+
 
     @GetMapping
     public ResponseEntity<List<com.example.hospital.entity.Medicine>> getAllMedicines() {

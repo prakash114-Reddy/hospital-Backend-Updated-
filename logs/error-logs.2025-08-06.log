@@ -1,0 +1,4 @@
+2025-08-06 17:10:40 [http-nio-8081-exec-3] ERROR c.e.h.serviceImpl.PatientServiceImpl - Patient not found with ID: 100
+2025-08-06 17:19:12 [http-nio-8081-exec-2] ERROR c.e.h.serviceImpl.PatientServiceImpl - Patient not found with ID: 100
+2025-08-06 17:26:01 [http-nio-8081-exec-4] ERROR c.e.h.serviceImpl.PatientServiceImpl - Patient not found with ID: 100
+2025-08-06 17:29:17 [http-nio-8081-exec-2] ERROR c.e.h.serviceImpl.PatientServiceImpl - Patient not found with ID: 101

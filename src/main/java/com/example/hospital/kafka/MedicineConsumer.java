@@ -2,6 +2,7 @@ package com.example.hospital.kafka;
 
 import com.example.hospital.entity.Medicine;
 import com.example.hospital.repository.MedicineRepository;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
@@ -12,26 +13,20 @@ public class MedicineConsumer {
     @Autowired
     private MedicineRepository medicineRepository;
 
+    private final ObjectMapper objectMapper = new ObjectMapper();
+
     @KafkaListener(topics = "medicine-upload-topic", groupId = "medicine-upload-group")
-    public void consume(String line) {
+    public void consume(String message) {
         try {
-            // Format: name,type,price,quantity
-            String[] fields = line.split(",");
-            if (fields.length < 4) {
-                System.err.println("❌ Skipping invalid line: " + line);
-                return;
-            }
+            // ✅ Convert JSON string directly into Medicine object
+            Medicine medicine = objectMapper.readValue(message, Medicine.class);
 
-            Medicine medicine = new Medicine();
-            medicine.setName(fields[0].trim());
-            medicine.setType(fields[1].trim());
-            medicine.setPrice(Double.parseDouble(fields[2].trim()));
-            medicine.setQuantity(Integer.parseInt(fields[3].trim()));
-
+            // Save into DB
             medicineRepository.save(medicine);
             System.out.println("✅ Medicine saved: " + medicine.getName());
+
         } catch (Exception e) {
-            System.err.println("❌ Error while consuming: " + e.getMessage());
+            System.err.println("❌ Error while consuming: " + e.getMessage() + " | message: " + message);
         }
     }
 }

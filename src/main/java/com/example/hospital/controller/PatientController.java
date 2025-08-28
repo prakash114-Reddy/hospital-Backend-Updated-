@@ -42,6 +42,7 @@ public class PatientController {
     public ResponseEntity<ResponseStructure<List<PatientResponseDto>>> getAllPatients() {
         return patientService.getAllPatients();
     }
+    
 
     @GetMapping("/{patientId}")
     public ResponseEntity<ResponseStructure<Patient>> getPatientById(@PathVariable int patientId) {

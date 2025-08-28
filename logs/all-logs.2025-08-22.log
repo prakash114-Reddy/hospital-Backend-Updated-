@@ -1,0 +1,961 @@
+2025-08-22 10:11:58 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cancelled in-flight FETCH request with correlation id 8020 due to node 0 being disconnected (elapsed time since creation: 55213620ms, elapsed time since send: 55213620ms, throttle time: 0ms, request timeout: 30000ms)
+2025-08-22 10:12:00 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cancelled in-flight METADATA request with correlation id 8021 due to node 0 being disconnected (elapsed time since creation: 1ms, elapsed time since send: 1ms, throttle time: 0ms, request timeout: 30000ms)
+2025-08-22 10:12:00 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Node 2147483647 disconnected.
+2025-08-22 10:12:00 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Error sending fetch request (sessionId=765665984, epoch=1027) to node 0:
+org.apache.kafka.common.errors.DisconnectException: null
+2025-08-22 10:12:00 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2025-08-22 10:12:00 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Requesting disconnect from last known coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Attempt to heartbeat with Generation{generationId=5, memberId='consumer-medicine-upload-group-1-178c6222-3d43-4a9c-8f15-632c1e5e42da', protocol='range'} and group instance id Optional.empty failed due to UNKNOWN_MEMBER_ID, resetting generation
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Giving away all assigned partitions as lost since generation/memberID has been reset,indicating that consumer is in old state or no longer part of the group
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Lost previously assigned partitions medicine-upload-topic-0
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions lost: [medicine-upload-topic-0]
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-f6033921-084b-4bc9-8126-7f7b3a6125a8
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=7, memberId='consumer-medicine-upload-group-1-f6033921-084b-4bc9-8126-7f7b3a6125a8', protocol='range'}
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 7: {consumer-medicine-upload-group-1-f6033921-084b-4bc9-8126-7f7b3a6125a8=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=7, memberId='consumer-medicine-upload-group-1-f6033921-084b-4bc9-8126-7f7b3a6125a8', protocol='range'}
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 10:12:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 10:12:03 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16h5m52s347ms330µs600ns).
+2025-08-22 10:12:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 10:12:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 10:12:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 12:07:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Node 0 disconnected.
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cancelled in-flight FETCH request with correlation id 21558 due to node 0 being disconnected (elapsed time since creation: 1030869ms, elapsed time since send: 1030869ms, throttle time: 0ms, request timeout: 30000ms)
+2025-08-22 12:07:32 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Error sending fetch request (sessionId=1022566794, epoch=11525) to node 0:
+org.apache.kafka.common.errors.DisconnectException: null
+2025-08-22 12:07:32 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Requesting disconnect from last known coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Attempt to heartbeat with Generation{generationId=7, memberId='consumer-medicine-upload-group-1-f6033921-084b-4bc9-8126-7f7b3a6125a8', protocol='range'} and group instance id Optional.empty failed due to UNKNOWN_MEMBER_ID, resetting generation
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Giving away all assigned partitions as lost since generation/memberID has been reset,indicating that consumer is in old state or no longer part of the group
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Lost previously assigned partitions medicine-upload-topic-0
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions lost: [medicine-upload-topic-0]
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 12:07:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-c2874921-683c-4213-8c6b-6eb98d206433
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=9, memberId='consumer-medicine-upload-group-1-c2874921-683c-4213-8c6b-6eb98d206433', protocol='range'}
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 9: {consumer-medicine-upload-group-1-c2874921-683c-4213-8c6b-6eb98d206433=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=9, memberId='consumer-medicine-upload-group-1-c2874921-683c-4213-8c6b-6eb98d206433', protocol='range'}
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 12:07:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 12:07:36 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m31s229ms478µs300ns).
+2025-08-22 14:51:01 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2025-08-22 14:51:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Node 0 disconnected.
+2025-08-22 14:51:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cancelled in-flight METADATA request with correlation id 37876 due to node 0 being disconnected (elapsed time since creation: 1302ms, elapsed time since send: 1302ms, throttle time: 0ms, request timeout: 30000ms)
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Attempt to heartbeat with Generation{generationId=9, memberId='consumer-medicine-upload-group-1-c2874921-683c-4213-8c6b-6eb98d206433', protocol='range'} and group instance id Optional.empty failed due to UNKNOWN_MEMBER_ID, resetting generation
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Giving away all assigned partitions as lost since generation/memberID has been reset,indicating that consumer is in old state or no longer part of the group
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Lost previously assigned partitions medicine-upload-topic-0
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions lost: [medicine-upload-topic-0]
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-22814d20-72c5-4c5b-a552-22f1046e76e8
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=11, memberId='consumer-medicine-upload-group-1-22814d20-72c5-4c5b-a552-22f1046e76e8', protocol='range'}
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 11: {consumer-medicine-upload-group-1-22814d20-72c5-4c5b-a552-22f1046e76e8=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=11, memberId='consumer-medicine-upload-group-1-22814d20-72c5-4c5b-a552-22f1046e76e8', protocol='range'}
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 14:51:03 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 15:36:04 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cancelled in-flight FETCH request with correlation id 37889 due to node 0 being disconnected (elapsed time since creation: 2700634ms, elapsed time since send: 2700634ms, throttle time: 0ms, request timeout: 30000ms)
+2025-08-22 15:36:04 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Node 2147483647 disconnected.
+2025-08-22 15:36:04 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2025-08-22 15:36:04 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Error sending fetch request (sessionId=1341985433, epoch=13899) to node 0:
+org.apache.kafka.common.errors.DisconnectException: null
+2025-08-22 15:36:05 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 15:36:05 [kafka-coordinator-heartbeat-thread | medicine-upload-group] WARN  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] consumer poll timeout has expired. This means the time between subsequent calls to poll() was longer than the configured max.poll.interval.ms, which typically implies that the poll loop is spending too much time processing messages. You can address this either by increasing max.poll.interval.ms or by reducing the maximum size of batches returned in poll() with max.poll.records.
+2025-08-22 15:36:05 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Member consumer-medicine-upload-group-1-22814d20-72c5-4c5b-a552-22f1046e76e8 sending LeaveGroup request to coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) due to consumer poll timeout has expired.
+2025-08-22 15:36:05 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 15:36:05 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-08-22 15:36:05 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: consumer pro-actively leaving the group
+2025-08-22 15:36:05 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Giving away all assigned partitions as lost since generation/memberID has been reset,indicating that consumer is in old state or no longer part of the group
+2025-08-22 15:36:05 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Lost previously assigned partitions medicine-upload-topic-0
+2025-08-22 15:36:05 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions lost: [medicine-upload-topic-0]
+2025-08-22 15:36:05 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 15:36:05 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] ERROR o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] LeaveGroup request with Generation{generationId=11, memberId='consumer-medicine-upload-group-1-22814d20-72c5-4c5b-a552-22f1046e76e8', protocol='range'} failed with error: The coordinator is not aware of this member.
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-4df71328-0f46-46a9-bbe3-1ed593515481
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=13, memberId='consumer-medicine-upload-group-1-4df71328-0f46-46a9-bbe3-1ed593515481', protocol='range'}
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 13: {consumer-medicine-upload-group-1-4df71328-0f46-46a9-bbe3-1ed593515481=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=13, memberId='consumer-medicine-upload-group-1-4df71328-0f46-46a9-bbe3-1ed593515481', protocol='range'}
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 15:36:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 15:36:08 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h30m30s185ms939µs700ns).
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Node 0 disconnected.
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cancelled in-flight FETCH request with correlation id 37918 due to node 0 being disconnected (elapsed time since creation: 920626ms, elapsed time since send: 920626ms, throttle time: 0ms, request timeout: 30000ms)
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Error sending fetch request (sessionId=1387995380, epoch=14) to node 0:
+org.apache.kafka.common.errors.DisconnectException: null
+2025-08-22 15:51:34 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Attempt to heartbeat with Generation{generationId=13, memberId='consumer-medicine-upload-group-1-4df71328-0f46-46a9-bbe3-1ed593515481', protocol='range'} and group instance id Optional.empty failed due to UNKNOWN_MEMBER_ID, resetting generation
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Giving away all assigned partitions as lost since generation/memberID has been reset,indicating that consumer is in old state or no longer part of the group
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Lost previously assigned partitions medicine-upload-topic-0
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions lost: [medicine-upload-topic-0]
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 15:51:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-853d10de-0b64-477b-83db-459509430246
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=15, memberId='consumer-medicine-upload-group-1-853d10de-0b64-477b-83db-459509430246', protocol='range'}
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 15: {consumer-medicine-upload-group-1-853d10de-0b64-477b-83db-459509430246=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=15, memberId='consumer-medicine-upload-group-1-853d10de-0b64-477b-83db-459509430246', protocol='range'}
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 15:51:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 15:51:58 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m4s301ms4µs400ns).
+2025-08-22 16:47:15 [RMI TCP Connection(345)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-08-22 16:47:15 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Revoke previously assigned partitions medicine-upload-topic-0
+2025-08-22 16:47:15 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 16:47:15 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Member consumer-medicine-upload-group-1-853d10de-0b64-477b-83db-459509430246 sending LeaveGroup request to coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) due to the consumer unsubscribed from all topics
+2025-08-22 16:47:15 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-08-22 16:47:15 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: consumer pro-actively leaving the group
+2025-08-22 16:47:15 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Unsubscribed all topics or patterns and assigned partitions
+2025-08-22 16:47:15 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-08-22 16:47:15 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: consumer pro-actively leaving the group
+2025-08-22 16:47:16 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2025-08-22 16:47:16 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-08-22 16:47:16 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2025-08-22 16:47:16 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2025-08-22 16:47:16 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.consumer for consumer-medicine-upload-group-1 unregistered
+2025-08-22 16:47:16 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: Consumer stopped
+2025-08-22 16:47:16 [RMI TCP Connection(345)-127.0.0.1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-22 16:47:16 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2025-08-22 16:47:17 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-08-22 16:47:17 [RMI TCP Connection(345)-127.0.0.1] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2025-08-22 16:47:17 [RMI TCP Connection(345)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-22 16:47:17 [RMI TCP Connection(345)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-22 16:47:17 [RMI TCP Connection(345)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-22 16:47:46 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-08-22 16:47:46 [restartedMain] INFO  c.e.hospital.HospitalApplication - Starting HospitalApplication using Java 17.0.12 with PID 27408 (C:\Users\prakash.k\Downloads\hospital (2) (1)\hospital\target\classes started by prakash.k in C:\Users\prakash.k\Downloads\hospital (2) (1)\hospital)
+2025-08-22 16:47:46 [restartedMain] INFO  c.e.hospital.HospitalApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 16:47:46 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 125 ms. Found 13 JPA repository interfaces.
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.AppointmentRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.BillRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.ContactMessageRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorAvailabilityRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorFeedbackRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.MedicineRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PatientRecordRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PatientRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PermissionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PrescriptionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.RolePermissionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.UserRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:47:48 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 108 ms. Found 1 Elasticsearch repository interface.
+2025-08-22 16:47:49 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2025-08-22 16:47:49 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-08-22 16:47:49 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 16:47:49 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-08-22 16:47:50 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 16:47:50 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3578 ms
+2025-08-22 16:47:50 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-22 16:47:50 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-08-22 16:47:50 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-22 16:47:51 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-22 16:47:51 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-22 16:47:51 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5bf2bb7d
+2025-08-22 16:47:51 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-22 16:47:51 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-22 16:47:52 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-08-22 16:47:52 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-22 16:47:54 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-22 16:47:54 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-22 16:47:55 [restartedMain] DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping filters: springSecurityFilterChain urls=[/*] order=-100, characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105, jwtAuthenticationFilter urls=[/*] order=2147483647, corsFilter urls=[/*] order=2147483647
+2025-08-22 16:47:55 [restartedMain] DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping servlets: dispatcherServlet urls=[/]
+2025-08-22 16:47:55 [restartedMain] DEBUG o.s.web.filter.CorsFilter - Filter 'corsFilter' configured for use
+2025-08-22 16:47:55 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-22 16:47:56 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-08-22 16:47:56 [restartedMain] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-08-22 16:47:57 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-08-22 16:47:57 [restartedMain] DEBUG org.elasticsearch.client.RestClient - request [HEAD http://localhost:9200/doctors] returned [HTTP/1.1 200 OK]
+2025-08-22 16:47:58 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-22 16:47:58 [restartedMain] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 64 mappings in 'requestMappingHandlerMapping'
+2025-08-22 16:47:58 [restartedMain] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-22 16:47:58 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-08-22 16:47:58 [restartedMain] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/payments/create-order'], Ant [pattern='/api/payments/create-order']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/payments/create-order'], Ant [pattern='/api/payments/create-order']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/auth/**'], Ant [pattern='/auth/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/auth/**'], Ant [pattern='/auth/**']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/genToken'], Ant [pattern='/genToken']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/genToken'], Ant [pattern='/genToken']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/patients/**'], Ant [pattern='/api/patients/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/patients/**'], Ant [pattern='/api/patients/**']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/doctors/**'], Ant [pattern='/api/doctors/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/doctors/**'], Ant [pattern='/api/doctors/**']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/appointments/**'], Ant [pattern='/api/appointments/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/appointments/**'], Ant [pattern='/api/appointments/**']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/contact/**'], Ant [pattern='/api/contact/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/contact/**'], Ant [pattern='/api/contact/**']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/medicines/**'], Ant [pattern='/api/medicines/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/medicines/**'], Ant [pattern='/api/medicines/**']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/otp/**'], Ant [pattern='/api/otp/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/otp/**'], Ant [pattern='/api/otp/**']]
+2025-08-22 16:47:59 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/superadmin/**'], Ant [pattern='/api/superadmin/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:47:59 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/superadmin/**'], Ant [pattern='/api/superadmin/**']]
+2025-08-22 16:47:59 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-08-22 16:47:59 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2025-08-22 16:47:59 [restartedMain] INFO  o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-medicine-upload-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = medicine-upload-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2025-08-22 16:47:59 [restartedMain] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025-08-22 16:48:00 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.1
+2025-08-22 16:48:00 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: f745dfdcee2b9851
+2025-08-22 16:48:00 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1755861480015
+2025-08-22 16:48:00 [restartedMain] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Subscribed to topic(s): medicine-upload-topic
+2025-08-22 16:48:00 [restartedMain] INFO  c.e.hospital.HospitalApplication - Started HospitalApplication in 14.465 seconds (process running for 16.694)
+2025-08-22 16:48:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cluster ID: vTiBBDmLQnur8kH4_S_rQA
+2025-08-22 16:48:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 16:48:00 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-228a1c05-01de-4b46-a63b-5b4f9d91d946
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=17, memberId='consumer-medicine-upload-group-1-228a1c05-01de-4b46-a63b-5b4f9d91d946', protocol='range'}
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 17: {consumer-medicine-upload-group-1-228a1c05-01de-4b46-a63b-5b4f9d91d946=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=17, memberId='consumer-medicine-upload-group-1-228a1c05-01de-4b46-a63b-5b4f9d91d946', protocol='range'}
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 16:48:01 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 16:50:26 [http-nio-8081-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-22 16:50:26 [http-nio-8081-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-22 16:50:26 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-08-22 16:50:26 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-08-22 16:50:26 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-08-22 16:50:26 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@53287950
+2025-08-22 16:50:26 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@1e7e3f7b
+2025-08-22 16:50:26 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-08-22 16:50:26 [http-nio-8081-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 7 ms
+2025-08-22 16:50:26 [http-nio-8081-exec-2] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Processing request for URI: /auth/signin
+2025-08-22 16:50:26 [http-nio-8081-exec-2] WARN  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: No Authorization header or does not start with Bearer. Skipping JWT authentication.
+2025-08-22 16:50:26 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - POST "/auth/signin", parameters={}
+2025-08-22 16:50:26 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.hospital.controller.AuthController#login(UserDto)
+2025-08-22 16:50:27 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.hospital.dto.UserDto@25cac343]
+2025-08-22 16:50:27 [http-nio-8081-exec-2] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-08-22 16:50:27 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-22 16:50:27 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{role=ADMIN, token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwcmFrYXNoIiwicm9sZSI6IkFETUlOIiwiZXhwIjoxNzU1ODk3 (truncated)...]
+2025-08-22 16:50:27 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-08-22 16:50:46 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Processing request for URI: /api/doctors
+2025-08-22 16:50:47 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: JWT extracted: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwcmFrYXNoIiwicm9sZSI6IkFETUlOIiwiZXhwIjoxNzU1ODk3NjI3LCJpYXQiOjE3NTU4NjE2Mjd9.s8WT3QOdO5HO8BcoY3tP9YeVU__GJXh7PMVqU0UQyyU
+2025-08-22 16:50:47 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Username extracted from JWT: prakash
+2025-08-22 16:50:47 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Username is not null and no existing authentication. Attempting to load UserDetails.
+2025-08-22 16:50:47 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: JWT token is valid for user: prakash
+2025-08-22 16:50:47 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Role extracted from JWT claims: ADMIN
+2025-08-22 16:50:47 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Authentication set in SecurityContextHolder for user: prakash
+2025-08-22 16:50:47 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/doctors", parameters={}
+2025-08-22 16:50:47 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.hospital.controller.DoctorController#getAllDoctors()
+2025-08-22 16:50:47 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-22 16:50:47 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [com.example.hospital.utility.ResponseStructure@18366412]
+2025-08-22 16:50:47 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-08-22 16:50:52 [http-nio-8081-exec-6] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Processing request for URI: /api/doctors/100
+2025-08-22 16:50:52 [http-nio-8081-exec-6] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: JWT extracted: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwcmFrYXNoIiwicm9sZSI6IkFETUlOIiwiZXhwIjoxNzU1ODk3NjI3LCJpYXQiOjE3NTU4NjE2Mjd9.s8WT3QOdO5HO8BcoY3tP9YeVU__GJXh7PMVqU0UQyyU
+2025-08-22 16:50:52 [http-nio-8081-exec-6] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Username extracted from JWT: prakash
+2025-08-22 16:50:52 [http-nio-8081-exec-6] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Username is not null and no existing authentication. Attempting to load UserDetails.
+2025-08-22 16:50:52 [http-nio-8081-exec-6] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: JWT token is valid for user: prakash
+2025-08-22 16:50:52 [http-nio-8081-exec-6] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Role extracted from JWT claims: ADMIN
+2025-08-22 16:50:52 [http-nio-8081-exec-6] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Authentication set in SecurityContextHolder for user: prakash
+2025-08-22 16:50:52 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/doctors/100", parameters={}
+2025-08-22 16:50:52 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.hospital.controller.DoctorController#getDoctorById(int)
+2025-08-22 16:50:52 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.example.hospital.exception.GlobalExceptionHandler#handleUserNotFound(UserNotFoundException)
+2025-08-22 16:50:52 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-22 16:50:52 [http-nio-8081-exec-6] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [com.example.hospital.utility.ResponseStructure@3d9b168f]
+2025-08-22 16:50:52 [http-nio-8081-exec-6] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.hospital.exception.UserNotFoundException: Doctor Not Found]
+2025-08-22 16:50:52 [http-nio-8081-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2025-08-22 16:54:48 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Revoke previously assigned partitions medicine-upload-topic-0
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Member consumer-medicine-upload-group-1-228a1c05-01de-4b46-a63b-5b4f9d91d946 sending LeaveGroup request to coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) due to the consumer unsubscribed from all topics
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: consumer pro-actively leaving the group
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Unsubscribed all topics or patterns and assigned partitions
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: consumer pro-actively leaving the group
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.consumer for consumer-medicine-upload-group-1 unregistered
+2025-08-22 16:54:48 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: Consumer stopped
+2025-08-22 16:54:48 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-22 16:54:48 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2025-08-22 16:54:49 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-08-22 16:54:49 [RMI TCP Connection(9)-127.0.0.1] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2025-08-22 16:54:49 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-22 16:54:49 [RMI TCP Connection(9)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-22 16:54:49 [RMI TCP Connection(9)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-22 16:54:56 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-08-22 16:54:56 [restartedMain] INFO  c.e.hospital.HospitalApplication - Starting HospitalApplication using Java 17.0.12 with PID 6192 (C:\Users\prakash.k\Downloads\hospital (2) (1)\hospital\target\classes started by prakash.k in C:\Users\prakash.k\Downloads\hospital (2) (1)\hospital)
+2025-08-22 16:54:56 [restartedMain] INFO  c.e.hospital.HospitalApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 16:54:57 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-22 16:54:57 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-22 16:54:57 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 113 ms. Found 13 JPA repository interfaces.
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.AppointmentRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.BillRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.ContactMessageRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorAvailabilityRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorFeedbackRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.MedicineRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PatientRecordRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PatientRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PermissionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PrescriptionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.RolePermissionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.UserRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 16:54:58 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 63 ms. Found 1 Elasticsearch repository interface.
+2025-08-22 16:54:59 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2025-08-22 16:54:59 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-08-22 16:54:59 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 16:54:59 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-08-22 16:54:59 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 16:54:59 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2169 ms
+2025-08-22 16:54:59 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-22 16:54:59 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-08-22 16:54:59 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-22 16:55:00 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-22 16:55:00 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-22 16:55:00 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2efde93
+2025-08-22 16:55:00 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-22 16:55:00 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-22 16:55:00 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-08-22 16:55:00 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-22 16:55:02 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-22 16:55:02 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-22 16:55:02 [restartedMain] DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping filters: springSecurityFilterChain urls=[/*] order=-100, characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105, jwtAuthenticationFilter urls=[/*] order=2147483647, corsFilter urls=[/*] order=2147483647
+2025-08-22 16:55:02 [restartedMain] DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping servlets: dispatcherServlet urls=[/]
+2025-08-22 16:55:02 [restartedMain] DEBUG o.s.web.filter.CorsFilter - Filter 'corsFilter' configured for use
+2025-08-22 16:55:02 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-22 16:55:03 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-08-22 16:55:03 [restartedMain] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-08-22 16:55:04 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-08-22 16:55:04 [restartedMain] DEBUG org.elasticsearch.client.RestClient - request [HEAD http://localhost:9200/doctors] returned [HTTP/1.1 200 OK]
+2025-08-22 16:55:04 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-22 16:55:04 [restartedMain] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 64 mappings in 'requestMappingHandlerMapping'
+2025-08-22 16:55:04 [restartedMain] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-22 16:55:04 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-08-22 16:55:04 [restartedMain] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-22 16:55:04 [restartedMain] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/payments/create-order'], Ant [pattern='/api/payments/create-order']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/payments/create-order'], Ant [pattern='/api/payments/create-order']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/auth/**'], Ant [pattern='/auth/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/auth/**'], Ant [pattern='/auth/**']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/genToken'], Ant [pattern='/genToken']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/genToken'], Ant [pattern='/genToken']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/patients/**'], Ant [pattern='/api/patients/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/patients/**'], Ant [pattern='/api/patients/**']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/doctors/**'], Ant [pattern='/api/doctors/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/doctors/**'], Ant [pattern='/api/doctors/**']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/appointments/**'], Ant [pattern='/api/appointments/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/appointments/**'], Ant [pattern='/api/appointments/**']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/contact/**'], Ant [pattern='/api/contact/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/contact/**'], Ant [pattern='/api/contact/**']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/medicines/**'], Ant [pattern='/api/medicines/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/medicines/**'], Ant [pattern='/api/medicines/**']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/otp/**'], Ant [pattern='/api/otp/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/otp/**'], Ant [pattern='/api/otp/**']]
+2025-08-22 16:55:05 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/superadmin/**'], Ant [pattern='/api/superadmin/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 16:55:05 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/superadmin/**'], Ant [pattern='/api/superadmin/**']]
+2025-08-22 16:55:05 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-08-22 16:55:05 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2025-08-22 16:55:05 [restartedMain] INFO  o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-medicine-upload-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = medicine-upload-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2025-08-22 16:55:05 [restartedMain] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025-08-22 16:55:05 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.1
+2025-08-22 16:55:05 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: f745dfdcee2b9851
+2025-08-22 16:55:05 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1755861905570
+2025-08-22 16:55:05 [restartedMain] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Subscribed to topic(s): medicine-upload-topic
+2025-08-22 16:55:05 [restartedMain] INFO  c.e.hospital.HospitalApplication - Started HospitalApplication in 9.087 seconds (process running for 10.645)
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cluster ID: vTiBBDmLQnur8kH4_S_rQA
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-69e368f8-a976-4061-943c-6a12eace4338
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=19, memberId='consumer-medicine-upload-group-1-69e368f8-a976-4061-943c-6a12eace4338', protocol='range'}
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 19: {consumer-medicine-upload-group-1-69e368f8-a976-4061-943c-6a12eace4338=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=19, memberId='consumer-medicine-upload-group-1-69e368f8-a976-4061-943c-6a12eace4338', protocol='range'}
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 16:55:06 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@63d3b434
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@7a6d5d81
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Processing request for URI: /api/doctors/100
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: JWT extracted: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwcmFrYXNoIiwicm9sZSI6IkFETUlOIiwiZXhwIjoxNzU1ODk3NjI3LCJpYXQiOjE3NTU4NjE2Mjd9.s8WT3QOdO5HO8BcoY3tP9YeVU__GJXh7PMVqU0UQyyU
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Username extracted from JWT: prakash
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Username is not null and no existing authentication. Attempting to load UserDetails.
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: JWT token is valid for user: prakash
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Role extracted from JWT claims: ADMIN
+2025-08-22 16:57:15 [http-nio-8081-exec-2] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Authentication set in SecurityContextHolder for user: prakash
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/doctors/100", parameters={}
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.hospital.controller.DoctorController#getDoctorById(int)
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.example.hospital.exception.GlobalExceptionHandler#handleUserNotFound(UserNotFoundException)
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [com.example.hospital.utility.ResponseStructure@455f6f0c]
+2025-08-22 16:57:15 [http-nio-8081-exec-2] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.hospital.exception.UserNotFoundException: Doctor Not Found]
+2025-08-22 16:57:15 [http-nio-8081-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
+2025-08-22 16:57:26 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Processing request for URI: /api/doctors
+2025-08-22 16:57:26 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: JWT extracted: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwcmFrYXNoIiwicm9sZSI6IkFETUlOIiwiZXhwIjoxNzU1ODk3NjI3LCJpYXQiOjE3NTU4NjE2Mjd9.s8WT3QOdO5HO8BcoY3tP9YeVU__GJXh7PMVqU0UQyyU
+2025-08-22 16:57:26 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Username extracted from JWT: prakash
+2025-08-22 16:57:26 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Username is not null and no existing authentication. Attempting to load UserDetails.
+2025-08-22 16:57:26 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: JWT token is valid for user: prakash
+2025-08-22 16:57:26 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Role extracted from JWT claims: ADMIN
+2025-08-22 16:57:26 [http-nio-8081-exec-3] INFO  c.e.h.j.c.JwtAuthenticationFilter - JwtAuthenticationFilter: Authentication set in SecurityContextHolder for user: prakash
+2025-08-22 16:57:26 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/doctors", parameters={}
+2025-08-22 16:57:26 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.hospital.controller.DoctorController#getAllDoctors()
+2025-08-22 16:57:26 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-22 16:57:26 [http-nio-8081-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [com.example.hospital.utility.ResponseStructure@20f29e82]
+2025-08-22 16:57:26 [http-nio-8081-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-08-22 17:00:36 [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 120 class path changes (0 additions, 120 deletions, 0 modifications)
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Revoke previously assigned partitions medicine-upload-topic-0
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Member consumer-medicine-upload-group-1-69e368f8-a976-4061-943c-6a12eace4338 sending LeaveGroup request to coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) due to the consumer unsubscribed from all topics
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: consumer pro-actively leaving the group
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Unsubscribed all topics or patterns and assigned partitions
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: consumer pro-actively leaving the group
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.consumer for consumer-medicine-upload-group-1 unregistered
+2025-08-22 17:00:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: Consumer stopped
+2025-08-22 17:00:36 [Thread-4] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-22 17:00:36 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2025-08-22 17:00:37 [RMI TCP Connection(8)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-08-22 17:00:37 [Thread-4] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2025-08-22 17:00:37 [Thread-4] WARN  org.apache.tomcat.util.net.Acceptor - Interrupt was received while waiting for the acceptor thread [http-nio-8081-Acceptor] to stop
+java.lang.InterruptedException: null
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer.tryAcquireSharedNanos(AbstractQueuedSynchronizer.java:1081)
+	at java.base/java.util.concurrent.CountDownLatch.await(CountDownLatch.java:276)
+	at org.apache.tomcat.util.net.Acceptor.stopMillis(Acceptor.java:187)
+	at org.apache.tomcat.util.net.NioEndpoint.stopInternal(NioEndpoint.java:305)
+	at org.apache.tomcat.util.net.AbstractEndpoint.stop(AbstractEndpoint.java:1432)
+	at org.apache.coyote.AbstractProtocol.stop(AbstractProtocol.java:721)
+	at org.apache.catalina.connector.Connector.stopInternal(Connector.java:1099)
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+	at org.apache.catalina.core.StandardService.removeConnector(StandardService.java:299)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.lambda$removeServiceConnectors$1(TomcatWebServer.java:173)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.doWithConnectors(TomcatWebServer.java:192)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.removeServiceConnectors(TomcatWebServer.java:170)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.stop(TomcatWebServer.java:358)
+	at org.springframework.boot.web.servlet.context.WebServerStartStopLifecycle.stop(WebServerStartStopLifecycle.java:53)
+	at org.springframework.context.SmartLifecycle.stop(SmartLifecycle.java:120)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:463)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:618)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:432)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:323)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1172)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:179)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.boot.devtools.restart.Restarter.stop(Restarter.java:308)
+	at org.springframework.boot.devtools.restart.Restarter.lambda$restart$1(Restarter.java:250)
+	at org.springframework.boot.devtools.restart.Restarter$LeakSafeThread.run(Restarter.java:612)
+2025-08-22 17:00:37 [Thread-4] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-22 17:00:37 [Thread-4] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-22 17:00:37 [Thread-4] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-22 17:01:34 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-08-22 17:01:34 [restartedMain] INFO  c.e.hospital.HospitalApplication - Starting HospitalApplication using Java 17.0.12 with PID 22420 (C:\Users\prakash.k\Downloads\hospital (2) (1)\hospital\target\classes started by prakash.k in C:\Users\prakash.k\Downloads\hospital (2) (1)\hospital)
+2025-08-22 17:01:34 [restartedMain] INFO  c.e.hospital.HospitalApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 17:01:34 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 78 ms. Found 13 JPA repository interfaces.
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.AppointmentRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.BillRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.ContactMessageRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorAvailabilityRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorFeedbackRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.DoctorRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.MedicineRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PatientRecordRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PatientRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PermissionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.PrescriptionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.RolePermissionRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.hospital.repository.UserRepository; If you want this repository to be a Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ElasticsearchRepository
+2025-08-22 17:01:35 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 55 ms. Found 1 Elasticsearch repository interface.
+2025-08-22 17:01:36 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2025-08-22 17:01:36 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-08-22 17:01:36 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 17:01:36 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-08-22 17:01:36 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 17:01:36 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1919 ms
+2025-08-22 17:01:36 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-22 17:01:36 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-08-22 17:01:37 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-22 17:01:37 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-22 17:01:37 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-22 17:01:37 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@cdc4664
+2025-08-22 17:01:37 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-22 17:01:37 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-22 17:01:37 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-08-22 17:01:37 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-22 17:01:38 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-22 17:01:39 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-22 17:01:39 [restartedMain] DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping filters: springSecurityFilterChain urls=[/*] order=-100, characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105, jwtAuthenticationFilter urls=[/*] order=2147483647, corsFilter urls=[/*] order=2147483647
+2025-08-22 17:01:39 [restartedMain] DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping servlets: dispatcherServlet urls=[/]
+2025-08-22 17:01:39 [restartedMain] DEBUG o.s.web.filter.CorsFilter - Filter 'corsFilter' configured for use
+2025-08-22 17:01:39 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-22 17:01:40 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-08-22 17:01:40 [restartedMain] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-08-22 17:01:40 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-08-22 17:01:40 [restartedMain] DEBUG org.elasticsearch.client.RestClient - request [HEAD http://localhost:9200/doctors] returned [HTTP/1.1 200 OK]
+2025-08-22 17:01:40 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 64 mappings in 'requestMappingHandlerMapping'
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/payments/create-order'], Ant [pattern='/api/payments/create-order']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/payments/create-order'], Ant [pattern='/api/payments/create-order']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/auth/**'], Ant [pattern='/auth/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/auth/**'], Ant [pattern='/auth/**']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/genToken'], Ant [pattern='/genToken']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/genToken'], Ant [pattern='/genToken']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/patients/**'], Ant [pattern='/api/patients/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/patients/**'], Ant [pattern='/api/patients/**']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/doctors/**'], Ant [pattern='/api/doctors/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/doctors/**'], Ant [pattern='/api/doctors/**']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/appointments/**'], Ant [pattern='/api/appointments/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/appointments/**'], Ant [pattern='/api/appointments/**']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/contact/**'], Ant [pattern='/api/contact/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/contact/**'], Ant [pattern='/api/contact/**']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/medicines/**'], Ant [pattern='/api/medicines/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/medicines/**'], Ant [pattern='/api/medicines/**']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/otp/**'], Ant [pattern='/api/otp/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/otp/**'], Ant [pattern='/api/otp/**']]
+2025-08-22 17:01:41 [restartedMain] WARN  o.s.s.c.a.web.builders.WebSecurity - You are asking Spring Security to ignore Deferred [Mvc [pattern='/api/superadmin/**'], Ant [pattern='/api/superadmin/**']]. This is not recommended -- please use permitAll via HttpSecurity#authorizeHttpRequests instead.
+2025-08-22 17:01:41 [restartedMain] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will not secure Deferred [Mvc [pattern='/api/superadmin/**'], Ant [pattern='/api/superadmin/**']]
+2025-08-22 17:01:41 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-08-22 17:01:41 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2025-08-22 17:01:41 [restartedMain] INFO  o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-medicine-upload-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = medicine-upload-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2025-08-22 17:01:41 [restartedMain] INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025-08-22 17:01:42 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.1
+2025-08-22 17:01:42 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: f745dfdcee2b9851
+2025-08-22 17:01:42 [restartedMain] INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1755862302013
+2025-08-22 17:01:42 [restartedMain] INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Subscribed to topic(s): medicine-upload-topic
+2025-08-22 17:01:42 [restartedMain] INFO  c.e.hospital.HospitalApplication - Started HospitalApplication in 7.733 seconds (process running for 8.927)
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Cluster ID: vTiBBDmLQnur8kH4_S_rQA
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-37adf692-1868-4692-be95-6c0f04a2d932
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=21, memberId='consumer-medicine-upload-group-1-37adf692-1868-4692-be95-6c0f04a2d932', protocol='range'}
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 21: {consumer-medicine-upload-group-1-37adf692-1868-4692-be95-6c0f04a2d932=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=21, memberId='consumer-medicine-upload-group-1-37adf692-1868-4692-be95-6c0f04a2d932', protocol='range'}
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 17:01:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 18:18:27 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2025-08-22 18:18:27 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 18:18:27 [kafka-coordinator-heartbeat-thread | medicine-upload-group] WARN  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] consumer poll timeout has expired. This means the time between subsequent calls to poll() was longer than the configured max.poll.interval.ms, which typically implies that the poll loop is spending too much time processing messages. You can address this either by increasing max.poll.interval.ms or by reducing the maximum size of batches returned in poll() with max.poll.records.
+2025-08-22 18:18:27 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Member consumer-medicine-upload-group-1-37adf692-1868-4692-be95-6c0f04a2d932 sending LeaveGroup request to coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) due to consumer poll timeout has expired.
+2025-08-22 18:18:27 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2025-08-22 18:18:27 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: consumer pro-actively leaving the group
+2025-08-22 18:18:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Giving away all assigned partitions as lost since generation/memberID has been reset,indicating that consumer is in old state or no longer part of the group
+2025-08-22 18:18:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Lost previously assigned partitions medicine-upload-topic-0
+2025-08-22 18:18:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions lost: [medicine-upload-topic-0]
+2025-08-22 18:18:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 18:18:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 18:18:29 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=22m21s334ms928µs).
+2025-08-22 18:18:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-0c4bbca5-1df5-46ba-adca-b7cf79c14ced
+2025-08-22 18:18:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 18:18:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=23, memberId='consumer-medicine-upload-group-1-0c4bbca5-1df5-46ba-adca-b7cf79c14ced', protocol='range'}
+2025-08-22 18:18:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 23: {consumer-medicine-upload-group-1-0c4bbca5-1df5-46ba-adca-b7cf79c14ced=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 18:18:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=23, memberId='consumer-medicine-upload-group-1-0c4bbca5-1df5-46ba-adca-b7cf79c14ced', protocol='range'}
+2025-08-22 18:18:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 18:18:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 18:18:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 18:18:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 18:18:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 19:09:27 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2025-08-22 19:09:27 [kafka-coordinator-heartbeat-thread | medicine-upload-group] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Requesting disconnect from last known coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Discovered group coordinator NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 2147483647 rack: null)
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Attempt to heartbeat with Generation{generationId=23, memberId='consumer-medicine-upload-group-1-0c4bbca5-1df5-46ba-adca-b7cf79c14ced', protocol='range'} and group instance id Optional.empty failed due to UNKNOWN_MEMBER_ID, resetting generation
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting generation and member id due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: encountered UNKNOWN_MEMBER_ID from HEARTBEAT response
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Giving away all assigned partitions as lost since generation/memberID has been reset,indicating that consumer is in old state or no longer part of the group
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Lost previously assigned partitions medicine-upload-topic-0
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions lost: [medicine-upload-topic-0]
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions revoked: [medicine-upload-topic-0]
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Request joining group due to: need to re-join with the given member-id: consumer-medicine-upload-group-1-2c9bfead-0494-4dba-ace6-2055fea3126d
+2025-08-22 19:09:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] (Re-)joining group
+2025-08-22 19:09:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully joined group with generation Generation{generationId=25, memberId='consumer-medicine-upload-group-1-2c9bfead-0494-4dba-ace6-2055fea3126d', protocol='range'}
+2025-08-22 19:09:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Finished assignment for group at generation 25: {consumer-medicine-upload-group-1-2c9bfead-0494-4dba-ace6-2055fea3126d=Assignment(partitions=[medicine-upload-topic-0])}
+2025-08-22 19:09:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Successfully synced group in generation Generation{generationId=25, memberId='consumer-medicine-upload-group-1-2c9bfead-0494-4dba-ace6-2055fea3126d', protocol='range'}
+2025-08-22 19:09:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Notifying assignor about the new Assignment(partitions=[medicine-upload-topic-0])
+2025-08-22 19:09:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Adding newly assigned partitions: medicine-upload-topic-0
+2025-08-22 19:09:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Found no committed offset for partition medicine-upload-topic-0
+2025-08-22 19:09:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-medicine-upload-group-1, groupId=medicine-upload-group] Resetting offset for partition medicine-upload-topic-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[NLPULTP2803311.FPS.NIHILENT.com:9092 (id: 0 rack: null)], epoch=0}}.
+2025-08-22 19:09:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  o.s.k.l.KafkaMessageListenerContainer - medicine-upload-group: partitions assigned: [medicine-upload-topic-0]
+2025-08-22 19:09:29 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m29s252ms97µs300ns).
